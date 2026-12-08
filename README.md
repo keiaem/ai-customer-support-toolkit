@@ -6,7 +6,7 @@ An open-source toolkit for privacy-conscious, multilingual customer support auto
 
 This early-stage project explores accessible support automation for small and medium-sized organizations. The initial prototype uses transparent rules rather than an AI model.
 
-## Current features (v0.1 prototype)
+## Current features (v0.2 prototype)
 
 - Classify tickets into account/login, billing/payment, technical issues or general inquiries.
 - Recognize multiple categories in one ticket.
@@ -14,6 +14,7 @@ This early-stage project explores accessible support automation for small and me
 - Flag potentially urgent tickets.
 - Mask common email addresses and report the number of replacements.
 - Return structured JSON for future integrations.
+- Local browser interface with ticket input, analysis results and reset.
 
 ## Getting started
 
@@ -25,7 +26,11 @@ python app.py "Dringend: Fehler beim Login, test@example.com"
 
 On Windows, use `py` instead of `python` if needed.
 
-Example output:
+### Browser interface
+
+Run `python gui.py` (or `py gui.py` on Windows), then open http://127.0.0.1:8765 in your browser. Click Analyze ticket to process the synthetic example. Stop the server with Ctrl+C. The interface is bound to the local machine and is not intended for public deployment.
+
+Example CLI output:
 
 ```json
 {
@@ -51,8 +56,8 @@ Processing is local; the application does not send network requests. Use synthet
 ## Roadmap
 
 - [x] v0.1 - Basic ticket analysis and email masking
-- [ ] v0.2 - Improved multilingual classification and language detection
-- [ ] v0.3 - Browser-based user interface
+- [x] v0.2 - Browser-based user interface
+- [ ] v0.3 - Improved multilingual classification and language detection
 - [ ] v0.4 - AI model integration and response suggestions
 - [ ] v0.5 - Customer support platform integrations
 - [ ] v1.0 - First stable release
